@@ -1,0 +1,9 @@
+data/
+cache/*.parquet
+oof/
+preds/
+submissions/
+.venv/
+__pycache__/
+*.pyc
+EXPERIMENTS.md
